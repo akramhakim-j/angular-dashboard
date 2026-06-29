@@ -1,0 +1,85 @@
+.sign-in-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #f4f6fb;
+}
+
+.sign-in-card {
+  width: min(380px, 100%);
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 18px 30px rgba(36, 52, 91, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  padding: 32px 28px;
+}
+
+.sign-in-header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.sign-in-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d2d6dc;
+  border-radius: 12px;
+  background: #f8fafc;
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.sign-in-submit {
+  width: 38%;
+  min-width: 140px;
+  padding: 14px 16px;
+  margin-top: 8px;
+  border-radius: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.sign-in-submit:hover {
+  background: #1d4ed8;
+}
+
+.field-error {
+  color: #dc2626;
+  font-size: 0.85rem;
+  min-height: 1.2rem;
+}
+
+.error {
+  color: #dc2626;
+  margin-top: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.font-weight-semibold {
+  font-weight: 500;
+}
